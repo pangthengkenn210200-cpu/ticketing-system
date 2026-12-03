@@ -40,6 +40,13 @@ New users can also sign up directly at `/signup` (they start as REQUESTER; an ad
 - **PICs** review tickets assigned to them and move them through the workflow: `New → In Review → Approved/Rejected → Completed`.
 - **Admins** use the `/admin` Maintain page to manage categories, category-to-PIC routing, user roles, and can reassign the PIC on any individual ticket.
 
+To get a local copy running:
+
+```bash
+git clone https://github.com/pangthengkenn210200-cpu/ticketing-system.git
+cd ticketing-system
+```
+
 ## Contributing
 
 1. Fork the repository
